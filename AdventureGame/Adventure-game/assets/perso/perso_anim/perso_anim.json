@@ -1,0 +1,132 @@
+{
+    "anims": [
+        {
+            "key": "walk_down_anim",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 6,
+            "frames": [
+                {
+                    "key": "perso",
+                    "frame": "tile012"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile013"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile014"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile015"
+                }
+            ]
+        },
+        {
+            "key": "walk_up_anim",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 6,
+            "frames": [
+                {
+                    "key": "perso",
+                    "frame": "tile021"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile022"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile023"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile020"
+                }
+            ]
+        },
+        {
+            "key": "walk_right_anim",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 6,
+            "frames": [
+                {
+                    "key": "perso",
+                    "frame": "tile017"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile016"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile019"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile018"
+                }
+            ]
+        },
+        {
+            "key": "walk_left_anim",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 6,
+            "frames": [
+                {
+                    "key": "perso",
+                    "frame": "tile016-e"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile017-e"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile018-e"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile019-e"
+                }
+            ]
+        },
+        {
+            "key": "idle_right_anim",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 2,
+            "frames": [
+                {
+                    "key": "perso",
+                    "frame": "tile004"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile005"
+                }
+            ]
+        },
+        {
+            "key": "idle_left_anim",
+            "type": "frames",
+            "repeat": -1,
+            "frameRate": 2,
+            "frames": [
+                {
+                    "key": "perso",
+                    "frame": "tile004-e"
+                },
+                {
+                    "key": "perso",
+                    "frame": "tile005-e"
+                }
+            ]
+        }
+    ]
+}
